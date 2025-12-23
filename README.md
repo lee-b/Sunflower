@@ -3,6 +3,15 @@ Note: Preferred repository hosting is [GitLab](https://gitlab.com/MeanEYE/Sunflo
 Sunflower
 =========
 
+**NOTE:** This is my own branch of Sunflower, with some extra features enabled that haven't been merged upstream (yet?). Namely:
+- The command buttons show the assigned shortcut keys for the buttons, much like in Norton Commander. This is intended to help you confirm and remember which keys to press to work with files quickly, without making mistakes such as moving files when you meant to copy. The feature is enabled by default, but can be disabled in preferences. A debian package (*.deb) will be uploaded as a Github release.
+
+**NOTE:** This branch isn't likely to be maintained regularly; I'll probably rebase it onto upstream every so often, if I keep using Sunflower.
+
+----
+
+Upstream docs follow.
+
 Sunflower is a small and highly customizable twin-panel file manager for Linux with support for plugins. It is intended to be an easy-to-use and powerful file manager that seamlessly integrates into the GNOME desktop environment (but not limited to). Fully compatible and native to Wayland compositors.
 
 ![Screen shot](https://i.imgur.com/s2FRrmH.png)
